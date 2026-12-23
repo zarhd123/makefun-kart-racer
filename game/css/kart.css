@@ -1,0 +1,14 @@
+/* Pasar Malam GP — page shell: one 1280x800 canvas, centred, night backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14102b; }
+body {
+  min-height: 100vh; display: grid; place-items: center;
+  font-family: "Trebuchet MS", Verdana, system-ui, sans-serif; color: #ffe9b8;
+}
+#stage { position: relative; line-height: 0; }
+#race {
+  width: min(100vw, calc(100vh * 1.6)); height: auto; display: block;
+  border-radius: 10px; box-shadow: 0 18px 60px rgba(0, 0, 0, .55);
+  background: #241b45; outline: none;
+}
+#fallback { position: absolute; inset: auto 16px 12px 16px; line-height: 1.4; margin: 0; }
